@@ -1,0 +1,1523 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>மாலை மலர் | Maalai Malar – Tamil News</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<style>
+/* ═══════════════════════════════════════════════════
+   CSS VARIABLES
+═══════════════════════════════════════════════════ */
+:root{
+  --red:       #e8181b;
+  --red-mid:   #c0151a;
+  --red-dark:  #8b0000;
+  --red-deep:  #5a0000;
+  --gold:      #c8820a;
+  --gold-lt:   #f0a825;
+  --gold-pale: #fff8ea;
+  --teal:      #0b7d8c;
+  --teal-lt:   #12a0b4;
+  --teal-pale: #eaf8fb;
+  --navy:      #131328;
+  --navy-mid:  #1d2a4e;
+  --navy-pale: #eef0f8;
+  --purple:    #6b21a8;
+  --purple-pale:#f5eeff;
+  --white:     #ffffff;
+  --cream:     #fffaf3;
+  --off-white: #f5f5f7;
+  --border:    #e4e4e8;
+  --border-w:  #e8d8c0;
+  --tx-dark:   #111827;
+  --tx-mid:    #374151;
+  --tx-muted:  #6b7280;
+  --g-red:     linear-gradient(135deg,#e8181b 0%,#8b0000 100%);
+  --g-red-h:   linear-gradient(150deg,#e8181b 0%,#c0151a 40%,#6b0000 100%);
+  --g-gold:    linear-gradient(135deg,#c8820a 0%,#f0a825 100%);
+  --g-teal:    linear-gradient(135deg,#0b7d8c 0%,#12a0b4 100%);
+  --g-navy:    linear-gradient(135deg,#131328 0%,#1d2a4e 100%);
+  --g-footer:  linear-gradient(160deg,#0d0d20 0%,#131328 55%,#1a1a38 100%);
+  --sh-sm:     0 2px 10px rgba(0,0,0,.07);
+  --sh-md:     0 4px 20px rgba(0,0,0,.10);
+  --sh-hover:  0 8px 28px rgba(0,0,0,.14);
+  --r-xs:4px; --r-sm:8px; --r-md:12px; --r-lg:18px; --r-xl:24px;
+  --ff:'Noto Serif Tamil',serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff);background:var(--off-white);color:var(--tx-dark);overflow-x:hidden;padding-bottom:62px}
+a{text-decoration:none;color:inherit}
+img{display:block;object-fit:cover;max-width:100%}
+ul{list-style:none}
+button{font-family:var(--ff)}
+
+/* ═══════════════════════════════════════════════════
+   LAYOUT HELPERS
+═══════════════════════════════════════════════════ */
+.container{max-width:1300px;margin:0 auto;padding:0 16px}
+
+/* ── Section Title variants ── */
+.sec-title{
+  display:flex;align-items:center;gap:10px;
+  font-size:1.05rem;font-weight:900;
+  padding:9px 16px;border-radius:var(--r-sm);
+  margin-bottom:16px;position:relative;overflow:hidden;
+  color:var(--white);
+}
+.sec-title::after{content:'';position:absolute;right:-20px;top:-14px;width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.08)}
+.st-red{background:var(--g-red)}
+.st-gold{background:var(--g-gold);color:var(--navy)}
+.st-teal{background:var(--g-teal)}
+.st-navy{background:var(--g-navy)}
+
+/* ── Accent title (no fill) ── */
+.sec-accent{
+  display:flex;align-items:center;gap:10px;
+  font-size:1.05rem;font-weight:900;color:var(--tx-dark);
+  margin-bottom:16px;padding-bottom:8px;
+  border-bottom:2px solid var(--border);
+}
+.sa-bar{width:5px;height:26px;border-radius:3px;flex-shrink:0}
+.sa-red{background:var(--g-red)} .sa-gold{background:var(--g-gold)} .sa-teal{background:var(--g-teal)} .sa-navy{background:var(--g-navy)}
+
+/* ── date tag ── */
+.dt{font-size:.7rem;color:var(--tx-muted);display:inline-flex;align-items:center;gap:4px}
+.dt i{color:var(--red)}
+
+/* ── universal button ── */
+.btn{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:7px 15px;border-radius:var(--r-xs);
+  font-size:.76rem;font-weight:800;letter-spacing:.3px;
+  border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;
+  font-family:var(--ff);white-space:nowrap;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--g-red);color:var(--white)}.btn-red:hover{box-shadow:0 6px 20px rgba(232,24,27,.3)}
+.btn-gold{background:var(--g-gold);color:var(--navy)}.btn-gold:hover{box-shadow:0 6px 20px rgba(200,130,10,.3)}
+.btn-teal{background:var(--g-teal);color:var(--white)}.btn-teal:hover{box-shadow:0 6px 20px rgba(11,125,140,.3)}
+.btn-navy{background:var(--g-navy);color:var(--white)}.btn-navy:hover{box-shadow:0 6px 20px rgba(19,19,40,.35)}
+.btn-ghost{background:transparent;color:var(--red);border:1.5px solid var(--red)}.btn-ghost:hover{background:var(--red);color:var(--white)}
+
+/* ── badges ── */
+.badge{position:absolute;top:9px;left:9px;font-size:.63rem;font-weight:900;padding:3px 9px;border-radius:20px;letter-spacing:.4px}
+.bg-red{background:var(--g-red);color:var(--white)}
+.bg-gold{background:var(--g-gold);color:var(--navy)}
+.bg-teal{background:var(--g-teal);color:var(--white)}
+.bg-navy{background:var(--g-navy);color:var(--white)}
+
+/* ── Section wrappers ── */
+.sec-white{background:var(--white);padding:24px 0}
+.sec-cream{background:var(--cream);padding:24px 0}
+.sec-off{background:var(--off-white);padding:24px 0}
+.sec-navy-pale{background:var(--navy-pale);padding:24px 0}
+.sec-teal-pale{background:var(--teal-pale);padding:24px 0}
+.sec-gold-pale{background:var(--gold-pale);padding:24px 0}
+
+/* ═══════════════════════════════════════════════════
+   LIVE TICKER
+═══════════════════════════════════════════════════ */
+.ticker-bar{
+  background:var(--navy);color:rgba(255,255,255,.9);
+  padding:6px 0;overflow:hidden;display:flex;align-items:center;
+  position:relative;z-index:1001;
+}
+.tk-label{background:var(--g-red);color:#fff;padding:2px 14px;font-size:.72rem;font-weight:900;white-space:nowrap;flex-shrink:0;letter-spacing:.6px}
+.tk-track{overflow:hidden;flex:1}
+.tk-scroll{display:flex;gap:56px;white-space:nowrap;animation:tkAnim 32s linear infinite;font-size:.75rem}
+.tk-scroll span::before{content:'◆ ';color:var(--gold-lt)}
+@keyframes tkAnim{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ═══════════════════════════════════════════════════
+   TOP HEADER
+═══════════════════════════════════════════════════ */
+.top-header{
+  background:var(--g-red-h);
+  position:sticky;top:0;z-index:1000;
+  box-shadow:0 4px 24px rgba(0,0,0,.28);
+}
+.hd-row{
+  display:flex;align-items:center;gap:10px;
+  padding:9px 16px;max-width:1300px;margin:0 auto;
+}
+
+/* Logo */
+.logo-wrap{display:flex;align-items:center;gap:9px;flex-shrink:0;text-decoration:none}
+.logo-box{
+  width:46px;height:46px;border-radius:9px;
+  background:rgba(255,255,255,.15);border:2px solid rgba(255,255,255,.3);
+  display:flex;align-items:center;justify-content:center;overflow:hidden;
+}
+.logo-box img{width:100%;height:100%;object-fit:cover}
+.logo-fallback{font-size:1.2rem;font-weight:900;color:#fff}
+.logo-txt .lta{font-size:1.3rem;font-weight:900;color:#fff;line-height:1.1;text-shadow:0 2px 6px rgba(0,0,0,.25)}
+.logo-txt .len{font-size:.58rem;color:rgba(255,255,255,.78);letter-spacing:2.5px;text-transform:uppercase}
+
+/* Search */
+.search-wrap{flex:1;min-width:0;display:flex;justify-content:center;padding:0 6px}
+.search-box{
+  display:flex;align-items:center;
+  background:rgba(255,255,255,.18);
+  border:1.5px solid rgba(255,255,255,.32);
+  border-radius:26px;overflow:hidden;
+  width:100%;max-width:440px;
+  transition:background .2s,box-shadow .2s;
+}
+.search-box:focus-within{background:rgba(255,255,255,.26);box-shadow:0 0 0 3px rgba(255,255,255,.22)}
+.search-box input{
+  flex:1;background:transparent;border:none;outline:none;
+  padding:8px 14px;font-size:.8rem;color:#fff;font-family:var(--ff);
+}
+.search-box input::placeholder{color:rgba(255,255,255,.62)}
+.search-box .s-btn{
+  background:rgba(255,255,255,.2);border:none;cursor:pointer;
+  padding:8px 13px;color:#fff;font-size:.88rem;
+  transition:background .2s;flex-shrink:0;
+}
+.search-box .s-btn:hover{background:rgba(255,255,255,.34)}
+
+/* Header right actions */
+.hd-actions{display:flex;align-items:center;gap:7px;flex-shrink:0}
+.app-btns{display:flex;gap:6px}
+.app-btn{
+  display:flex;align-items:center;gap:5px;
+  background:rgba(255,255,255,.13);border:1.5px solid rgba(255,255,255,.26);
+  border-radius:var(--r-xs);padding:5px 10px;
+  color:#fff;font-size:.68rem;font-weight:700;
+  transition:background .2s;
+}
+.app-btn i{font-size:.88rem}
+.app-btn:hover{background:rgba(255,255,255,.22)}
+.soc-row{display:flex;gap:5px}
+.soc-row a{
+  width:29px;height:29px;border-radius:50%;
+  background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.2);
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:.78rem;
+  transition:background .2s,transform .2s;
+}
+.soc-row a:hover{background:rgba(255,255,255,.28);transform:scale(1.12)}
+.epaper-btn{
+  background:#fff;color:var(--red-dark);
+  padding:6px 13px;border-radius:var(--r-xs);
+  font-size:.72rem;font-weight:900;
+  display:flex;align-items:center;gap:5px;
+  transition:box-shadow .2s,transform .2s;
+  border:none;cursor:pointer;
+}
+.epaper-btn:hover{box-shadow:0 4px 14px rgba(0,0,0,.2);transform:translateY(-2px)}
+
+/* Mobile search slide bar */
+.mob-search-bar{
+  display:none;
+  background:rgba(100,0,0,.4);
+  backdrop-filter:blur(6px);
+  padding:8px 14px;
+}
+.mob-search-bar.open{display:flex}
+.mob-search-bar .search-box{max-width:100%;width:100%}
+
+/* Hamburger + mob search icon */
+.mob-search-icon,.hamburger{
+  display:none;background:none;border:none;color:#fff;
+  cursor:pointer;padding:5px;font-size:1.05rem;
+}
+.hamburger{flex-direction:column;gap:5px}
+.hamburger span{display:block;width:22px;height:2.5px;background:#fff;border-radius:3px;transition:all .3s}
+
+/* ═══════════════════════════════════════════════════
+   CATEGORY NAV
+═══════════════════════════════════════════════════ */
+.cat-nav{
+  background:#fff;
+  border-bottom:3px solid var(--red);
+  box-shadow:0 2px 8px rgba(0,0,0,.06);
+  position:sticky;top:65px;z-index:990;
+}
+.cat-inner{
+  max-width:1300px;margin:0 auto;
+  display:flex;align-items:center;
+  padding:0 16px;
+}
+.cat-scroll{
+  display:flex;gap:0;overflow-x:auto;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  flex:1;
+}
+.cat-scroll::-webkit-scrollbar{display:none}
+.cat-scroll li a{
+  display:block;padding:11px 13px;
+  font-size:.78rem;font-weight:700;color:var(--tx-mid);
+  white-space:nowrap;position:relative;transition:color .2s;
+}
+.cat-scroll li a::after{
+  content:'';position:absolute;bottom:0;left:50%;right:50%;
+  height:3px;background:var(--g-red);
+  transition:left .22s,right .22s;border-radius:3px 3px 0 0;
+}
+.cat-scroll li a:hover,.cat-scroll li a.active{color:var(--red)}
+.cat-scroll li a:hover::after,.cat-scroll li a.active::after{left:8%;right:8%}
+
+/* ═══════════════════════════════════════════════════
+   PAGE BODY LAYOUT: sidebar + main
+═══════════════════════════════════════════════════ */
+.page-body{
+  max-width:1300px;margin:0 auto;
+  display:grid;
+  grid-template-columns:210px 1fr;
+  gap:20px;
+  padding:18px 16px 32px;
+  align-items:start;
+}
+
+/* ═══════════════════════════════════════════════════
+   SIDEBAR
+═══════════════════════════════════════════════════ */
+.sidebar{position:sticky;top:118px;min-width:0}
+.sb-head{
+  background:var(--g-red);color:#fff;
+  padding:10px 14px;border-radius:var(--r-sm) var(--r-sm) 0 0;
+  font-size:.86rem;font-weight:900;
+  display:flex;align-items:center;gap:8px;
+}
+.sb-body{
+  background:#fff;
+  border:1.5px solid var(--border);
+  border-top:none;
+  border-radius:0 0 var(--r-sm) var(--r-sm);
+  overflow:hidden;
+}
+.sb-link a{
+  display:flex;align-items:center;gap:9px;
+  padding:9px 14px;font-size:.78rem;font-weight:600;
+  color:var(--tx-mid);border-bottom:1px solid var(--border);
+  transition:background .18s,color .18s,padding-left .18s;
+}
+.sb-link:last-child a{border-bottom:none}
+.sb-link a i{width:16px;color:var(--red-mid);font-size:.8rem;text-align:center;flex-shrink:0}
+.sb-link a:hover{background:var(--cream);color:var(--red);padding-left:20px}
+.sb-link a:hover i{color:var(--red)}
+
+/* Sidebar mini-ad */
+.sb-ad{
+  background:var(--gold-pale);border:2px dashed var(--border-w);
+  border-radius:var(--r-md);margin-top:14px;padding:18px 10px;
+  text-align:center;font-size:.7rem;color:var(--tx-muted);
+}
+.sb-ad i{font-size:1.2rem;color:var(--gold);display:block;margin-bottom:5px}
+
+/* ═══════════════════════════════════════════════════
+   MAIN CONTENT AREA
+═══════════════════════════════════════════════════ */
+.main-content{min-width:0}
+
+/* ── Breaking band ── */
+.break-band{
+  display:flex;align-items:center;overflow:hidden;
+  background:var(--g-navy);
+  border-radius:var(--r-sm);margin-bottom:18px;padding:8px 12px;
+}
+.break-tag{
+  background:var(--g-red);color:#fff;
+  font-size:.7rem;font-weight:900;padding:3px 11px;
+  border-radius:3px;flex-shrink:0;letter-spacing:.5px;margin-right:11px;
+}
+.break-scroll{overflow:hidden;flex:1}
+.break-text{
+  white-space:nowrap;font-size:.76rem;color:rgba(255,255,255,.9);
+  font-weight:600;animation:tkAnim 28s linear infinite;
+}
+
+/* ═══════════════════════════════════════════════════
+   HERO SECTION
+═══════════════════════════════════════════════════ */
+.hero-grid{
+  display:grid;grid-template-columns:1.5fr 1fr;
+  gap:16px;margin-bottom:24px;
+}
+.hero-main{
+  border-radius:var(--r-lg);overflow:hidden;
+  position:relative;box-shadow:var(--sh-md);
+}
+.hero-main img{width:100%;height:400px;object-fit:cover;transition:transform .5s;display:block}
+.hero-main:hover img{transform:scale(1.04)}
+.hero-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(50,0,0,.92) 0%,rgba(0,0,0,.08) 58%,transparent 100%);
+  display:flex;flex-direction:column;justify-content:flex-end;padding:22px;
+}
+.hero-cat-badge{
+  display:inline-block;background:var(--g-gold);color:var(--navy);
+  font-size:.66rem;font-weight:900;padding:3px 12px;
+  border-radius:20px;margin-bottom:8px;letter-spacing:.5px;
+}
+.hero-title{
+  font-size:1.38rem;font-weight:900;color:#fff;
+  line-height:1.4;margin-bottom:9px;
+  text-shadow:0 2px 8px rgba(0,0,0,.3);
+}
+.hero-desc{font-size:.78rem;color:rgba(255,255,255,.8);line-height:1.6;margin-bottom:12px}
+.hero-meta{display:flex;align-items:center;justify-content:space-between}
+.hero-date{font-size:.68rem;color:rgba(255,255,255,.7);display:flex;align-items:center;gap:4px}
+
+.hero-side{display:flex;flex-direction:column;gap:12px}
+.side-card{
+  display:flex;background:#fff;
+  border-radius:var(--r-md);overflow:hidden;
+  box-shadow:var(--sh-sm);
+  transition:transform .22s,box-shadow .22s;
+}
+.side-card:hover{transform:translateY(-4px);box-shadow:var(--sh-hover)}
+.side-thumb{width:105px;flex-shrink:0;overflow:hidden}
+.side-thumb img{width:105px;height:100%;min-height:88px;object-fit:cover;transition:transform .4s}
+.side-card:hover .side-thumb img{transform:scale(1.07)}
+.side-body{flex:1;padding:10px 12px;display:flex;flex-direction:column;gap:5px}
+.side-title{font-size:.81rem;font-weight:800;line-height:1.4;color:var(--tx-dark);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.side-title:hover{color:var(--red)}
+
+/* ═══════════════════════════════════════════════════
+   UNIVERSAL NEWS CARD
+═══════════════════════════════════════════════════ */
+.card{
+  background:#fff;border-radius:var(--r-md);
+  overflow:hidden;box-shadow:var(--sh-sm);
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--sh-hover)}
+.c-img{position:relative;overflow:hidden;flex-shrink:0}
+.c-img img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .4s;display:block}
+.card:hover .c-img img{transform:scale(1.06)}
+.c-body{padding:12px 14px 15px;flex:1;display:flex;flex-direction:column;gap:6px}
+.c-title{
+  font-size:.86rem;font-weight:800;line-height:1.45;color:var(--tx-dark);
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+  transition:color .2s;
+}
+.c-title:hover{color:var(--red)}
+.c-desc{font-size:.74rem;color:var(--tx-muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.c-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:4px}
+
+/* ═══════════════════════════════════════════════════
+   HORIZONTAL SCROLL SECTION
+═══════════════════════════════════════════════════ */
+.hscroll-wrap{position:relative;margin-bottom:24px}
+.hscroll-row{
+  display:flex;gap:14px;
+  overflow-x:auto;scroll-behavior:smooth;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  padding:4px 2px 8px;
+}
+.hscroll-row::-webkit-scrollbar{display:none}
+.hscroll-row .card{flex:0 0 220px;min-width:220px}
+.hscroll-row .card .c-img img{aspect-ratio:4/3}
+
+/* Scroll Arrows */
+.sc-prev,.sc-next{
+  position:absolute;top:50%;transform:translateY(-50%);
+  width:34px;height:34px;border-radius:50%;
+  background:#fff;border:1.5px solid var(--border);
+  box-shadow:0 2px 10px rgba(0,0,0,.12);
+  cursor:pointer;display:flex;align-items:center;justify-content:center;
+  color:var(--tx-dark);font-size:.82rem;z-index:10;
+  transition:background .2s,color .2s;
+}
+.sc-prev:hover,.sc-next:hover{background:var(--red);color:#fff;border-color:var(--red)}
+.sc-prev{left:-14px}
+.sc-next{right:-14px}
+
+/* ═══════════════════════════════════════════════════
+   STATIC GRID SECTIONS
+═══════════════════════════════════════════════════ */
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:24px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-bottom:24px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-bottom:24px}
+
+/* ═══════════════════════════════════════════════════
+   CINEMA FEATURED
+═══════════════════════════════════════════════════ */
+.cinema-wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;margin-bottom:24px}
+.cin-feat{border-radius:var(--r-lg);overflow:hidden;position:relative;box-shadow:var(--sh-md)}
+.cin-feat img{width:100%;height:370px;object-fit:cover;transition:transform .5s;display:block}
+.cin-feat:hover img{transform:scale(1.04)}
+.cin-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(10,10,30,.92) 0%,transparent 55%);
+  display:flex;flex-direction:column;justify-content:flex-end;padding:20px;
+}
+.cin-side{display:flex;flex-direction:column;gap:12px}
+
+/* ═══════════════════════════════════════════════════
+   LATEST NEWS LIST
+═══════════════════════════════════════════════════ */
+.latest-list{display:flex;flex-direction:column;gap:11px}
+.lat-item{
+  display:flex;gap:12px;background:#fff;
+  border-radius:var(--r-md);padding:11px;box-shadow:var(--sh-sm);
+  transition:transform .22s,box-shadow .22s;align-items:flex-start;
+}
+.lat-item:hover{transform:translateY(-3px);box-shadow:var(--sh-hover)}
+.lat-thumb{width:80px;height:80px;flex-shrink:0;border-radius:var(--r-xs);overflow:hidden}
+.lat-thumb img{width:80px;height:80px;object-fit:cover;transition:transform .4s}
+.lat-item:hover .lat-thumb img{transform:scale(1.08)}
+.lat-body{flex:1}
+.lat-title{font-size:.83rem;font-weight:800;line-height:1.4;margin-bottom:5px;color:var(--tx-dark);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.lat-title:hover{color:var(--red)}
+
+/* ═══════════════════════════════════════════════════
+   DUAL COLUMN (tech+auto, sports+medical)
+═══════════════════════════════════════════════════ */
+.dual-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:24px}
+.dc-inner{}
+.col-feat{border-radius:var(--r-md);overflow:hidden;position:relative;margin-bottom:13px;box-shadow:var(--sh-sm)}
+.col-feat img{width:100%;height:200px;object-fit:cover;transition:transform .4s;display:block}
+.col-feat:hover img{transform:scale(1.05)}
+.col-feat-ov{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(10,10,30,.88) 0%,transparent 55%);
+  display:flex;flex-direction:column;justify-content:flex-end;padding:14px;
+}
+.cfo-title{font-size:.92rem;font-weight:800;color:#fff;line-height:1.4;margin-bottom:6px}
+.col-list{display:flex;flex-direction:column;gap:10px}
+.col-item{display:flex;gap:10px;align-items:flex-start;padding-bottom:10px;border-bottom:1px solid var(--border)}
+.col-item:last-child{border-bottom:none;padding-bottom:0}
+.ci-thumb{width:74px;height:64px;flex-shrink:0;border-radius:var(--r-xs);overflow:hidden}
+.ci-thumb img{width:74px;height:64px;object-fit:cover;transition:transform .4s}
+.col-item:hover .ci-thumb img{transform:scale(1.08)}
+.ci-body{flex:1}
+.ci-title{font-size:.79rem;font-weight:800;color:var(--tx-dark);line-height:1.4;margin-bottom:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ci-title:hover{color:var(--red)}
+
+/* ═══════════════════════════════════════════════════
+   ASTROLOGY
+═══════════════════════════════════════════════════ */
+.astro-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.astro-card{
+  background:#fff;border-radius:var(--r-md);
+  padding:15px 7px 13px;text-align:center;
+  box-shadow:var(--sh-sm);border:1.5px solid var(--border);
+  cursor:pointer;position:relative;overflow:hidden;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.astro-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(200,130,10,.07),rgba(11,125,140,.07));opacity:0;transition:opacity .3s}
+.astro-card:hover{transform:translateY(-6px);box-shadow:0 10px 28px rgba(200,130,10,.2);border-color:var(--gold)}
+.astro-card:hover::before{opacity:1}
+.ast-icon{
+  width:50px;height:50px;margin:0 auto 8px;
+  border-radius:50%;background:linear-gradient(135deg,var(--gold-pale),var(--cream));
+  border:2.5px solid var(--border-w);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.4rem;transition:border-color .25s,box-shadow .25s;
+  position:relative;z-index:1;
+}
+.astro-card:hover .ast-icon{border-color:var(--gold);box-shadow:0 0 12px rgba(200,130,10,.35)}
+.ast-ta{font-size:.82rem;font-weight:900;color:var(--red-dark);position:relative;z-index:1}
+.ast-en{font-size:.6rem;color:var(--tx-muted);margin-bottom:6px;position:relative;z-index:1}
+.ast-prev{font-size:.65rem;color:var(--tx-muted);line-height:1.5;margin-bottom:8px;position:relative;z-index:1}
+
+/* ═══════════════════════════════════════════════════
+   SECTION "READ MORE" ROW
+═══════════════════════════════════════════════════ */
+.sec-more-divider{
+  display:flex;align-items:center;gap:12px;
+  padding:12px 0 2px;
+}
+.sec-more-divider::before,.sec-more-divider::after{
+  content:'';flex:1;height:1px;
+  background:var(--border);
+}
+.sec-more-btn{
+  display:inline-flex;align-items:center;gap:5px;
+  padding:5px 14px;
+  border-radius:var(--r-xs);
+  font-size:.72rem;font-weight:700;
+  border:1.5px solid var(--red);
+  color:var(--red);
+  background:#fff;
+  cursor:pointer;
+  font-family:var(--ff);
+  white-space:nowrap;
+  transition:background .18s,color .18s,box-shadow .18s;
+}
+.sec-more-btn:hover{
+  background:var(--g-red);
+  color:#fff;
+  border-color:transparent;
+  box-shadow:0 3px 10px rgba(232,24,27,.22);
+}
+.sec-more-btn i{font-size:.65rem}
+/* keep all old variant class names harmless */
+.smb-red,.smb-gold,.smb-teal,.smb-navy,
+.smb-outline-red,.smb-outline-gold,.smb-outline-teal,.smb-outline-navy{}
+
+/* ═══════════════════════════════════════════════════
+   AD STRIP
+═══════════════════════════════════════════════════ */
+.ad-strip{
+  background:#fff;border:2px dashed var(--border-w);
+  border-radius:var(--r-md);text-align:center;
+  padding:14px;margin-bottom:20px;
+  font-size:.74rem;color:var(--tx-muted);
+}
+.ad-strip i{color:var(--gold);margin-right:5px}
+
+/* ═══════════════════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════════════════ */
+footer{background:var(--g-footer);color:rgba(255,255,255,.82);padding:40px 0 0;margin-top:6px}
+.footer-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr;gap:24px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.1)}
+.f-lta{color:#fff;font-size:1.28rem;font-weight:900;line-height:1.1}
+.f-len{font-size:.58rem;color:rgba(255,255,255,.72);letter-spacing:2.5px;text-transform:uppercase}
+.f-desc{font-size:.76rem;line-height:1.85;margin:11px 0 14px}
+.f-soc{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:13px}
+.f-soc a{
+  width:33px;height:33px;border-radius:50%;
+  background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.17);
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:.82rem;
+  transition:background .2s,transform .2s;
+}
+.f-soc a:hover{background:rgba(255,255,255,.25);transform:scale(1.12)}
+.f-apps{display:flex;gap:8px;flex-wrap:wrap}
+.f-app{
+  display:flex;align-items:center;gap:6px;
+  background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.18);
+  border-radius:var(--r-xs);padding:5px 12px;
+  font-size:.68rem;font-weight:700;color:#fff;
+  transition:background .2s;
+}
+.f-app:hover{background:rgba(255,255,255,.2)}
+.f-stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px}
+.fstat .fn{font-size:1.1rem;font-weight:900;color:#fff}
+.fstat .fl{font-size:.62rem;color:rgba(255,255,255,.6)}
+.f-h{font-size:.9rem;font-weight:900;color:#fff;margin-bottom:12px;padding-bottom:7px;border-bottom:1.5px solid rgba(255,255,255,.15)}
+.f-links{display:flex;flex-direction:column;gap:7px}
+.f-links a{font-size:.76rem;color:rgba(255,255,255,.72);transition:color .2s,padding-left .2s}
+.f-links a:hover{color:#fff;padding-left:5px}
+.f-contact p{font-size:.76rem;color:rgba(255,255,255,.78);margin-bottom:7px;display:flex;gap:7px;align-items:flex-start}
+.f-contact p i{color:rgba(255,255,255,.55);margin-top:2px;flex-shrink:0;width:14px}
+.footer-bottom{text-align:center;padding:14px;font-size:.72rem;color:rgba(255,255,255,.55)}
+.footer-bottom span{color:rgba(255,255,255,.88);font-weight:700}
+.footer-bottom a{color:rgba(255,255,255,.65)}
+.footer-bottom a:hover{color:#fff}
+
+/* ═══════════════════════════════════════════════════
+   BOTTOM NAVBAR (mobile)
+═══════════════════════════════════════════════════ */
+.bottom-nav{
+  display:none;
+  position:fixed;bottom:0;left:0;right:0;
+  background:var(--navy);
+  border-top:2px solid rgba(255,255,255,.08);
+  z-index:1200;
+  box-shadow:0 -4px 20px rgba(0,0,0,.28);
+}
+.bnav-inner{
+  display:grid;grid-template-columns:repeat(5,1fr);
+  max-width:480px;margin:0 auto;
+}
+.bnav-item{
+  display:flex;flex-direction:column;align-items:center;
+  padding:8px 4px 6px;
+  color:rgba(255,255,255,.55);
+  cursor:pointer;transition:color .2s;
+  font-size:.56rem;font-weight:700;gap:3px;
+  background:none;border:none;
+  font-family:var(--ff);
+}
+.bnav-item i{font-size:1.1rem}
+.bnav-item.active,.bnav-item:hover{color:#fff}
+.bnav-item.active i,.bnav-item:hover i{color:var(--red)}
+.bnav-home i{color:var(--red)} /* home always red */
+
+/* ═══════════════════════════════════════════════════
+   MOBILE DRAWER
+═══════════════════════════════════════════════════ */
+.mob-overlay{
+  display:none;position:fixed;inset:0;z-index:2000;
+  background:rgba(0,0,0,.5);
+}
+.mob-overlay.open{display:flex}
+.mob-drawer{
+  background:#fff;width:82%;max-width:290px;
+  height:100%;overflow-y:auto;
+  padding:0;display:flex;flex-direction:column;
+}
+.mob-drawer-head{
+  background:var(--g-red-h);color:#fff;
+  padding:14px 16px;display:flex;align-items:center;justify-content:space-between;
+  flex-shrink:0;
+}
+.mob-drawer-head .logo-txt .lta{font-size:1.1rem}
+.mob-close{background:none;border:none;color:#fff;font-size:1.2rem;cursor:pointer}
+.mob-cat-list{padding:8px 0}
+.mob-cat-list li a{
+  display:flex;align-items:center;gap:10px;
+  padding:11px 18px;font-size:.84rem;font-weight:700;
+  color:var(--tx-mid);border-bottom:1px solid var(--border);
+}
+.mob-cat-list li:last-child a{border-bottom:none}
+.mob-cat-list li a i{width:18px;color:var(--red);text-align:center}
+.mob-cat-list li a:hover{background:var(--cream);color:var(--red)}
+
+/* ═══════════════════════════════════════════════════
+   ANIMATIONS
+═══════════════════════════════════════════════════ */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ═══════════════════════════════════════════════════
+   RESPONSIVE — TABLET (900px)
+═══════════════════════════════════════════════════ */
+@media(max-width:1040px){
+  .grid-4{grid-template-columns:repeat(3,1fr)}
+  .astro-grid{grid-template-columns:repeat(4,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .app-btns{display:none}
+}
+
+@media(max-width:900px){
+  body{padding-bottom:62px}
+  .page-body{grid-template-columns:1fr;gap:0;padding:14px 12px 28px}
+  .sidebar{display:none}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-main img{height:300px}
+  .cinema-wrap{grid-template-columns:1fr}
+  .cin-feat img{height:280px}
+  .dual-cols{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .astro-grid{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .sc-prev{left:4px}.sc-next{right:4px}
+  .bottom-nav{display:block}
+  .soc-row{display:none}
+  /* push icons to far right when search-wrap shrinks */
+  .hd-actions{margin-left:auto}
+}
+
+@media(max-width:660px){
+  body{padding-bottom:62px}
+  .hd-actions .app-btns,.hd-actions .soc-row,.epaper-btn{display:none}
+  .search-wrap{display:none}
+  .mob-search-icon,.hamburger{display:flex !important}
+  /* push search + hamburger icons to the far right */
+  .hd-actions{margin-left:auto;gap:4px}
+  .cat-nav{top:55px}
+  .sidebar{display:none}
+  .hero-title{font-size:1.05rem}
+  .grid-4,.grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-2{grid-template-columns:1fr}
+  .dual-cols{grid-template-columns:1fr}
+  .astro-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-grid>div:nth-child(3),.footer-grid>div:nth-child(4){display:none}
+  .hscroll-row .card{flex:0 0 185px;min-width:185px}
+  .sc-prev{display:none}.sc-next{display:none}
+  .hero-grid{grid-template-columns:1fr}
+  .cinema-wrap{grid-template-columns:1fr}
+  .hero-side{display:none}
+}
+
+@media(max-width:380px){
+  .grid-4,.grid-3{grid-template-columns:1fr}
+  .astro-grid{grid-template-columns:repeat(2,1fr)}
+  .hscroll-row .card{flex:0 0 168px;min-width:168px}
+}
+
+/* ═══════════════════════════════════════════════════
+   WEB STORIES SECTION
+═══════════════════════════════════════════════════ */
+.ws-section{
+  margin-bottom:24px;
+  text-align:center;
+}
+.ws-title{
+  font-size:1.3rem;font-weight:900;
+  color:var(--tx-dark);
+  margin-bottom:18px;
+  position:relative;display:inline-block;
+}
+.ws-title::before,.ws-title::after{
+  content:'';
+  position:absolute;bottom:-5px;left:0;right:0;
+  height:2px;background:var(--border);
+}
+.ws-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+  margin-bottom:16px;
+}
+.ws-card{
+  border-radius:var(--r-md);
+  overflow:hidden;
+  position:relative;
+  cursor:pointer;
+  box-shadow:var(--sh-sm);
+  transition:transform .25s,box-shadow .25s;
+  aspect-ratio:9/13;
+}
+.ws-card:hover{transform:translateY(-5px) scale(1.02);box-shadow:var(--sh-hover)}
+.ws-card img{
+  width:100%;height:100%;
+  object-fit:cover;
+  transition:transform .45s;
+  display:block;
+}
+.ws-card:hover img{transform:scale(1.07)}
+.ws-card-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(10,10,10,.88) 0%,rgba(0,0,0,.15) 55%,transparent 100%);
+  display:flex;flex-direction:column;justify-content:flex-end;
+  padding:14px 12px;
+}
+.ws-headline{
+  font-size:.82rem;font-weight:800;color:#fff;
+  line-height:1.4;margin-bottom:6px;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+  text-shadow:0 1px 4px rgba(0,0,0,.5);
+}
+.ws-date{
+  font-size:.67rem;color:rgba(255,255,255,.72);
+  display:flex;align-items:center;gap:4px;letter-spacing:.3px;
+}
+/* Play indicator ring – Instagram-stories style */
+.ws-card::before{
+  content:'';
+  position:absolute;inset:0;
+  border-radius:var(--r-md);
+  border:3px solid transparent;
+  background:linear-gradient(var(--white),var(--white)) padding-box,
+             var(--g-red) border-box;
+  opacity:0;
+  transition:opacity .25s;
+  pointer-events:none;
+  z-index:2;
+}
+.ws-card:hover::before{opacity:1}
+
+@media(max-width:900px){
+  .ws-grid{grid-template-columns:repeat(4,1fr)}
+}
+@media(max-width:660px){
+  .ws-grid{grid-template-columns:repeat(2,1fr)}
+  .ws-title{font-size:1.1rem}
+}
+@media(max-width:380px){
+  .ws-grid{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════
+  LIVE TICKER
+═══════════════════════════════════════════════ -->
+<div class="ticker-bar">
+  <span class="tk-label">🟡 LIVE</span>
+  <div class="tk-track">
+    <div class="tk-scroll">
+      <span>சென்னையில் கனமழை எச்சரிக்கை – அடுத்த 48 மணி நேரம்</span>
+      <span>தமிழக சட்டசபை கூட்டத்தொடர் – முதலமைச்சர் முக்கிய அறிவிப்பு</span>
+      <span>இந்தியா vs ஆஸ்திரேலியா: நாளை டெஸ்ட் தொடர் தொடக்கம்</span>
+      <span>சென்னை பங்குச்சந்தை: Sensex 200 புள்ளிகள் ஏற்றம்</span>
+      <span>ChatGPT-5 வெளியீடு – AI உலகில் புரட்சி</span>
+      <span>NEET 2025 முடிவுகள் – தமிழக மாணவர்கள் சாதனை</span>
+      <span>சென்னையில் கனமழை எச்சரிக்கை – அடுத்த 48 மணி நேரம்</span>
+      <span>தமிழக சட்டசபை கூட்டத்தொடர் – முதலமைச்சர் முக்கிய அறிவிப்பு</span>
+      <span>இந்தியா vs ஆஸ்திரேலியா: நாளை டெஸ்ட் தொடர் தொடக்கம்</span>
+      <span>சென்னை பங்குச்சந்தை: Sensex 200 புள்ளிகள் ஏற்றம்</span>
+      <span>ChatGPT-5 வெளியீடு – AI உலகில் புரட்சி</span>
+      <span>NEET 2025 முடிவுகள் – தமிழக மாணவர்கள் சாதனை</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+  TOP HEADER
+═══════════════════════════════════════════════ -->
+<header class="top-header" id="topHeader">
+  <div class="hd-row">
+    <!-- Logo -->
+    <a href="#" class="logo-wrap">
+      <div class="logo-box">
+        <img src="assets/images/logo.png" alt="Logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+        <span class="logo-fallback" style="display:none"> <img src="images/maalaimalar logo.png" alt="logo"> </span>
+      </div>
+      <div class="logo-txt">
+        <div class="lta">மாலை மலர்</div>
+        <div class="len">MAALAI MALAR</div>
+      </div>
+    </a>
+
+    <!-- Desktop Search -->
+    <div class="search-wrap">
+      <div class="search-box">
+        <input type="text" placeholder="செய்திகளை தேடுங்கள்..." id="searchInput"/>
+        <button class="s-btn" onclick="doSearch()"><i class="fas fa-search"></i></button>
+      </div>
+    </div>
+
+    <!-- Right Actions -->
+    <div class="hd-actions">
+      <div class="app-btns">
+        <a href="#" class="app-btn"><i class="fab fa-apple"></i> App Store</a>
+        <a href="#" class="app-btn"><i class="fab fa-google-play"></i> Play Store</a>
+      </div>
+      <div class="soc-row">
+        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" title="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+      <a href="#" class="epaper-btn"><i class="fas fa-newspaper"></i> E-Paper</a>
+      <!-- Mobile icons -->
+      <button class="mob-search-icon" onclick="toggleMobSearch()"><i class="fas fa-search"></i></button>
+      <button class="hamburger" onclick="openDrawer()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <!-- Mobile search slide-down -->
+  <div class="mob-search-bar" id="mobSearchBar">
+    <div class="search-box" style="max-width:100%;width:100%">
+      <input type="text" placeholder="செய்திகளை தேடுங்கள்..."/>
+      <button class="s-btn"><i class="fas fa-search"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════════════
+  CATEGORY NAV
+═══════════════════════════════════════════════ -->
+<nav class="cat-nav">
+  <div class="cat-inner">
+    <ul class="cat-scroll" id="catScroll">
+      <li><a href="#" class="active">செய்திகள்</a></li>
+      <li><a href="#">தமிழ்நாடு</a></li>
+      <li><a href="#">இந்தியா</a></li>
+      <li><a href="#">உலகம்</a></li>
+      <li><a href="#">சினிமா</a></li>
+      <li><a href="#">விளையாட்டு</a></li>
+      <li><a href="#">தொழில்நுட்பம்</a></li>
+      <li><a href="#">ஆட்டோமொபைல்</a></li>
+      <li><a href="#">வணிகம்</a></li>
+      <li><a href="#">ஜோதிடம்</a></li>
+      <li><a href="#">உடல்நலம்</a></li>
+      <li><a href="#">லைஃப்ஸ்டைல்</a></li>
+      <li><a href="#">பொழுதுபோக்கு</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════
+  MOBILE DRAWER
+═══════════════════════════════════════════════ -->
+<div class="mob-overlay" id="mobOverlay" onclick="closeDrawer(event)">
+  <div class="mob-drawer">
+    <div class="mob-drawer-head">
+      <div class="logo-txt"><div class="lta">மாலை மலர்</div><div class="len">MAALAI MALAR</div></div>
+      <button class="mob-close" onclick="closeDrawerDirect()"><i class="fas fa-times"></i></button>
+    </div>
+    <ul class="mob-cat-list">
+      <li><a href="#"><i class="fas fa-home"></i>முகப்பு</a></li>
+      <li><a href="#"><i class="fas fa-map-marker-alt"></i>தமிழ்நாடு</a></li>
+      <li><a href="#"><i class="fas fa-flag"></i>இந்தியா</a></li>
+      <li><a href="#"><i class="fas fa-globe"></i>உலகம்</a></li>
+      <li><a href="#"><i class="fas fa-film"></i>சினிமா</a></li>
+      <li><a href="#"><i class="fas fa-trophy"></i>விளையாட்டு</a></li>
+      <li><a href="#"><i class="fas fa-microchip"></i>தொழில்நுட்பம்</a></li>
+      <li><a href="#"><i class="fas fa-car"></i>ஆட்டோமொபைல்</a></li>
+      <li><a href="#"><i class="fas fa-chart-line"></i>வணிகம்</a></li>
+      <li><a href="#"><i class="fas fa-star"></i>ஜோதிடம்</a></li>
+      <li><a href="#"><i class="fas fa-heartbeat"></i>உடல்நலம்</a></li>
+      <li><a href="#"><i class="fas fa-leaf"></i>லைஃப்ஸ்டைல்</a></li>
+      <li><a href="#"><i class="fas fa-graduation-cap"></i>கல்வி</a></li>
+      <li><a href="#"><i class="fas fa-briefcase"></i>வேலைவாய்ப்பு</a></li>
+      <li><a href="#"><i class="fas fa-utensils"></i>சமையல்</a></li>
+      <li><a href="#"><i class="fas fa-om"></i>ஆன்மீகம்</a></li>
+      <li><a href="#"><i class="fas fa-plane"></i>பயணம்</a></li>
+      <li><a href="#"><i class="fas fa-newspaper"></i>E-Paper</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+  PAGE BODY: SIDEBAR + MAIN CONTENT
+═══════════════════════════════════════════════ -->
+<div class="page-body">
+
+  <!-- ─────────── SIDEBAR ─────────── -->
+  <aside class="sidebar">
+    <div class="sb-head"><i class="fas fa-layer-group"></i> பிரிவுகள்</div>
+    <div class="sb-body">
+      <div class="sb-link"><a href="#"><i class="fas fa-microchip"></i>தொழில்நுட்பம்</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-car"></i>ஆட்டோமொபைல்</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-venus"></i>பெண்கள் உலகம்</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-spa"></i>அழகு</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-stethoscope"></i>மருத்துவம்</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-utensils"></i>சமையல்</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-om"></i>ஆன்மீகம்</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-graduation-cap"></i>கல்வி</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-briefcase"></i>வேலைவாய்ப்பு</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-chart-line"></i>நிதி</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-plane"></i>பயணம்</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-landmark"></i>அரசியல்</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-trophy"></i>விளையாட்டு</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-film"></i>சினிமா</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-star"></i>ஜோதிடம்</a></div>
+      <div class="sb-link"><a href="#"><i class="fas fa-heart"></i>லைஃப்ஸ்டைல்</a></div>
+    </div>
+    <div class="sb-ad">
+      <i class="fas fa-ad"></i>
+      விளம்பரம் வெளியிட<br/>தொடர்பு கொள்ளுங்கள்
+    </div>
+  </aside>
+
+  <!-- ─────────── MAIN CONTENT ─────────── -->
+  <main class="main-content">
+
+    <!-- Breaking band -->
+    <div class="break-band">
+      <span class="break-tag">🟡 Top News</span>
+      <div class="break-scroll">
+        <span class="break-text">தமிழக அரசு புதிய திட்டங்கள் • சென்னை மழை எச்சரிக்கை • இந்திய பங்குசந்தை புதிய உச்சம் • IPL 2025 இறுதி போட்டி இன்று • AI உலகில் புதிய சாதனை • தமிழக அரசு புதிய திட்டங்கள் • சென்னை மழை எச்சரிக்கை • இந்திய பங்குசந்தை புதிய உச்சம்</span>
+      </div>
+    </div>
+
+    <!-- ╔═════════════════════════════════╗
+         HERO SECTION
+    ╚═════════════════════════════════╝ -->
+    <div class="sec-title st-red reveal"><i class="fas fa-fire"></i> தலைப்புச்செய்திகள்</div>
+    <div class="hero-grid reveal">
+      <div class="hero-main">
+        <img src="images/news 1.avif" alt="hero" onerror="this.src='https://placehold.co/760x400/8b0000/ffffff?text=மாலை+மலர்+செய்தி'"/>
+        <div class="hero-overlay">
+          <span class="hero-cat-badge">தமிழ்நாடு</span>
+          <h2 class="hero-title"> அமைச்சர்களாக பதவியேற்ற ஷாஜகான், வன்னிஅரசுக்கு இலாக்கா ஒதுக்கீடு... </h2>
+          <p class="hero-desc">சென்னையை மையமாகக் கொண்டு தமிழகத்தில் 5 இடங்களில் நவீன தொழில்நுட்பப் பூங்காக்கள் அமைக்கப்படும்.</p>
+          <div class="hero-meta">
+            <span class="hero-date"><i class="fas fa-clock"></i> மே 20, 2025 | காலை 9:30</span>
+            <a href="#" class="btn btn-gold"><i class="fas fa-arrow-right"></i> மேலும் படிக்க</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-side">
+        <div class="side-card">
+          <div class="side-thumb"><img src="images/news 2.avif" alt="" onerror="this.src='https://placehold.co/105x110/c0151a/fff?text=செய்தி'"/></div>
+          <div class="side-body">
+            <a href="#" class="side-title"> "யாரையும் புண்படுத்தும்படி பேச வேண்டாம்" - தி.மு.க.-வினருக்கு மு.க.ஸ்டாலின் வேண்டுகோள்!... </a>
+            <span class="dt"><i class="fas fa-clock"></i> மே 20, 2025</span>
+            <a href="#" class="btn btn-red" style="margin-top:5px;font-size:.68rem;padding:5px 11px">மேலும் படிக்க</a>
+          </div>
+        </div>
+        <div class="side-card">
+          <div class="side-thumb"><img src="images/news 3.avif" alt="" onerror="this.src='https://placehold.co/105x110/0b7d8c/fff?text=செய்தி'"/></div>
+          <div class="side-body">
+            <a href="#" class="side-title"> முன்னாள் அமைச்சர் சேகர்பாபு மீது போலீசார் வழக்குப்பதிவு...</a>
+            <span class="dt"><i class="fas fa-clock"></i> மே 20, 2025</span>
+            <a href="#" class="btn btn-teal" style="margin-top:5px;font-size:.68rem;padding:5px 11px">மேலும் படிக்க</a>
+          </div>
+        </div>
+        <div class="side-card">
+          <div class="side-thumb"><img src="images/news 4.avif" alt="" onerror="this.src='https://placehold.co/105x110/c8820a/fff?text=செய்தி'"/></div>
+          <div class="side-body">
+            <a href="#" class="side-title"> பதவியேற்பு விழாவை புறக்கணித்த மற்றொரு ஐயூஎம்எல் எம்எல்ஏ - அதிருப்தியில் இருப்பதாக தகவல்... </a>
+            <span class="dt"><i class="fas fa-clock"></i> மே 20, 2025</span>
+            <a href="#" class="btn btn-gold" style="margin-top:5px;font-size:.68rem;padding:5px 11px">மேலும் படிக்க</a>
+          </div>
+        </div>
+        <div class="side-card">
+          <div class="side-thumb"><img src="images/news 5.avif" alt="" onerror="this.src='https://placehold.co/105x110/131328/fff?text=செய்தி'"/></div>
+          <div class="side-body">
+            <a href="#" class="side-title"> மேகதாது அணை விவகாரம்: தமிழக அரசின் தெளிவான நிலைப்பாட்டை அறிவிக்க வேண்டும்- எடப்பாடி பழனிசாமி... </a>
+            <span class="dt"><i class="fas fa-clock"></i> மே 20, 2025</span>
+            <a href="#" class="btn btn-navy" style="margin-top:5px;font-size:.68rem;padding:5px 11px">மேலும் படிக்க</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero – Read More -->
+    <div class="sec-more-divider reveal">
+      <a href="#" class="sec-more-btn">Read More <i class="fas fa-chevron-right"></i></a>
+    </div>
+
+    <!-- Ad -->
+    <div class="ad-strip reveal"><i class="fas fa-ad"></i> இங்கே விளம்பரம் வெளியிட தொடர்பு கொள்ளுங்கள் | Advertisement Space</div>
+
+    <!-- ╔═════════════════════════════════╗
+         LATEST NEWS — SCROLL ROW
+    ╚═════════════════════════════════╝ -->
+    <div class="reveal">
+      <div class="sec-title st-navy"><i class="fas fa-bolt"></i> தலைப்புச் செய்திகள்</div>
+      <div class="hscroll-wrap">
+        <button class="sc-prev" onclick="scrollRow('row1',-1)"><i class="fas fa-chevron-left"></i></button>
+        <div class="hscroll-row" id="row1">
+          <!-- 8 scroll cards -->
+          <div class="card"><div class="c-img"><img src="images/news 2.avif" alt="" onerror="this.src='https://placehold.co/220x165/8b0000/fff?text=செய்தி'"/><span class="badge bg-red">தமிழ்நாடு</span></div><div class="c-body"><a href="#" class="c-title">"யாரையும் புண்படுத்தும்படி பேச வேண்டாம்" - தி.மு.க.-வினருக்கு மு.க.ஸ்டாலின் வேண்டுகோள்!...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 20</span><a href="#" class="btn btn-red" style="font-size:.65rem;padding:4px 9px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/news 3.avif" alt="" onerror="this.src='https://placehold.co/220x165/0b7d8c/fff?text=செய்தி'"/><span class="badge bg-teal">தமிழ்நாடு</span></div><div class="c-body"><a href="#" class="c-title">முன்னாள் அமைச்சர் சேகர்பாபு மீது போலீசார் வழக்குப்பதிவு...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>         மே 20</span><a href="#" class="btn btn-teal" style="font-size:.65rem;padding:4px 9px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/news 4.avif" alt="" onerror="this.src='https://placehold.co/220x165/c8820a/fff?text=செய்தி'"/><span class="badge bg-gold">தமிழ்நாடு</span></div><div class="c-body"><a href="#" class="c-title">மெட்ரோ ரயில் விரிவாக்கம் – சென்னையில் 3 புதிய தடங்கள் அறிவிப்பு</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 19</span><a href="#" class="btn btn-gold" style="font-size:.65rem;padding:4px 9px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/news 5.avif" alt="" onerror="this.src='https://placehold.co/220x165/131328/fff?text=செய்தி'"/><span class="badge bg-navy">தமிழ்நாடு</span></div><div class="c-body"><a href="#" class="c-title">தமிழக தொழில் மேம்பாட்டிற்கு ரூ.5000 கோடி முதலீடு – புதிய ஒப்பந்தம்</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 19</span><a href="#" class="btn btn-navy" style="font-size:.65rem;padding:4px 9px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/news 6.avif" alt="" onerror="this.src='https://placehold.co/220x165/8b0000/fff?text=செய்தி'"/><span class="badge bg-red">தமிழ்நாடு</span></div><div class="c-body"><a href="#" class="c-title">தோற்றதற்கான காரணத்தை தேடுகிறது திமுக... ஒரு கட்சியின் தலைவரை தரம்தாழ்ந்து விமர்சிப்பதா?...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 18</span><a href="#" class="btn btn-red" style="font-size:.65rem;padding:4px 9px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/news 7.avif" alt="" onerror="this.src='https://placehold.co/220x165/0b7d8c/fff?text=செய்தி'"/><span class="badge bg-teal">தமிழ்நாடு</span></div><div class="c-body"><a href="#" class="c-title">எங்களுக்கு எடப்பாடி பழனிசாமி தான் பொதுச்செயலாளர்...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 18</span><a href="#" class="btn btn-teal" style="font-size:.65rem;padding:4px 9px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/news 8.avif" alt="" onerror="this.src='https://placehold.co/220x165/8b0000/fff?text=செய்தி'"/><span class="badge bg-red">தமிழ்நாடு</span></div><div class="c-body"><a href="#" class="c-title">ட்விஷா ஷர்மா வரதட்சணைக் கொலை வழக்கு...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 20</span><a href="#" class="btn btn-red" style="font-size:.65rem;padding:4px 9px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/news 9.avif" alt="" onerror="this.src='https://placehold.co/220x165/0b7d8c/fff?text=செய்தி'"/><span class="badge bg-teal">தமிழ்நாடு</span></div><div class="c-body"><a href="#" class="c-title">மத்திய கிழக்கு போர்...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 19</span><a href="#" class="btn btn-teal" style="font-size:.65rem;padding:4px 9px">மேலும் படிக்க</a></div></div></div>
+        <button class="sc-next" onclick="scrollRow('row1',1)"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+
+    <!-- Headlines – Read More -->
+    <div class="sec-more-divider reveal">
+      <a href="#" class="sec-more-btn">Read More <i class="fas fa-chevron-right"></i></a>
+    </div>
+
+    <div style="background:var(--navy-pale);border-radius:var(--r-md);padding:18px;margin-bottom:24px" class="reveal">
+      <div class="sec-title st-gold" style="margin-bottom:16px"><i class="fas fa-film"></i> சினிமா</div>
+      <div class="cinema-wrap">
+        <div class="cin-feat">
+          <img src="images/cinema news 1.avif" alt="" onerror="this.src='https://placehold.co/560x370/131328/fff?text=சினிமா+செய்தி'"/>
+          <img src="images/cinema news 2.avif" alt="" onerror="this.src='https://placehold.co/560x370/131328/fff?text=சினிமா+செய்தி'"/>
+          <img src="images/cinema news 3.avif" alt="" onerror="this.src='https://placehold.co/560x370/131328/fff?text=சினிமா+செய்தி'"/>
+          <div class="cin-overlay">
+            <span class="hero-cat-badge">படம் விமர்சனம்</span>
+            <h2 class="hero-title" style="font-size:1.2rem"> மக்கள் பணிகள் சிறக்கட்டும்- முதலமைச்சர் விஜய், அமைச்சர்களுக்கு மாரி செல்வராஜ் வாழ்த்து...</h2>
+            <div class="hero-meta">
+              <span class="hero-date"><i class="fas fa-clock"></i> மே 20, 2025</span>
+              <a href="#" class="btn btn-gold">மேலும் படிக்க</a>
+            </div>
+          </div>
+        </div>
+        <div class="cin-side">
+          <div class="card"><div class="c-img"><img src="images/cinema news 4.avif" alt="" onerror="this.src='https://placehold.co/400x225/c8820a/fff?text=சினிமா'"/><span class="badge bg-gold">சினிமா</span></div><div class="c-body"><a href="#" class="c-title">சினிமா செய்திகள் இயக்குநர் மாரி செல்வராஜின் புது அவதாரம்... </a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 20</span><a href="#" class="btn btn-gold" style="font-size:.65rem;padding:4px 9px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/cinema news 5.avif" alt="" onerror="this.src='https://placehold.co/400x225/131328/fff?text=சினிமா'"/><span class="badge bg-navy">சினிமா</span></div><div class="c-body"><a href="#" class="c-title">சினிமா செய்திகள் Karuppu படம் வெற்றி குறித்து ஜோதிகா சொல்வது என்ன?...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 19</span><a href="#" class="btn btn-navy" style="font-size:.65rem;padding:4px 9px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/cinema news 6.avif" alt="" onerror="this.src='https://placehold.co/400x225/0b7d8c/fff?text=சினிமா'"/><span class="badge bg-teal">சினிமா</span></div><div class="c-body"><a href="#" class="c-title">சினிமா செய்திகள் விஜய் ஆண்டனியின் புது படம் குறித்து வெளியான First Look போஸ்டர்...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 19</span><a href="#" class="btn btn-teal" style="font-size:.65rem;padding:4px 9px">மேலும் படிக்க</a></div></div></div>
+        </div>
+      </div>
+
+      <!-- Cinema Scroll Row -->
+      <div class="sec-accent" style="margin-top:6px">
+        <span class="sa-bar sa-gold"></span>
+        <span>சமீபத்திய சினிமா செய்திகள்</span>
+      </div>
+      <div class="hscroll-wrap">
+        <button class="sc-prev" onclick="scrollRow('cinRow',-1)"><i class="fas fa-chevron-left"></i></button>
+        <div class="hscroll-row" id="cinRow">
+          <div class="card"><div class="c-img"><img src="images/cinema news 7.avif" alt="" onerror="this.src='https://placehold.co/220x165/c8820a/fff?text=சினிமா'"/></div><div class="c-body"><a href="#" class="c-title">‘சாருகேசி’ படத்தின் இசை, டிரெய்லரை வெளியிட்டார் ரஜினிகாந்த்...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 18</span><a href="#" class="btn btn-gold" style="font-size:.64rem;padding:4px 8px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/cinema news 8.avif" alt="" onerror="this.src='https://placehold.co/220x165/131328/fff?text=சினிமா'"/></div><div class="c-body"><a href="#" class="c-title">நயன்தாரா புதிய படம் – ஓடிடி திட்டம் வெளியீடு</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 17</span><a href="#" class="btn btn-navy" style="font-size:.64rem;padding:4px 8px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/cinema news 9.avif" alt="" onerror="this.src='https://placehold.co/220x165/0b7d8c/fff?text=சினிமா'"/></div><div class="c-body"><a href="#" class="c-title">தளபதி விஜய் – கடைசி படம் GOAT 2 அறிவிப்பு?</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 17</span><a href="#" class="btn btn-teal" style="font-size:.64rem;padding:4px 8px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/cinema news 10.avif" alt="" onerror="this.src='https://placehold.co/220x165/8b0000/fff?text=சினிமா'"/></div><div class="c-body"><a href="#" class="c-title">விக்ரம் 2 – அதிகாரப்பூர்வ அறிவிப்பு; ஷூட்டிங் தொடக்கம்</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 16</span><a href="#" class="btn btn-red" style="font-size:.64rem;padding:4px 8px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/cinema news 7.avif" alt="" onerror="this.src='https://placehold.co/220x165/c8820a/fff?text=சினிமா'"/></div><div class="c-body"><a href="#" class="c-title">சித்தார்த் – ஆர்யா இணைந்த கோமெடி படம் அறிவிப்பு</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 16</span><a href="#" class="btn btn-gold" style="font-size:.64rem;padding:4px 8px">மேலும் படிக்க</a></div></div></div>
+        </div>
+        <button class="sc-next" onclick="scrollRow('cinRow',1)"><i class="fas fa-chevron-right"></i></button>
+      </div>
+
+      <!-- Cinema – Read More -->
+      <div class="sec-more-divider" style="padding-top:18px">
+        <a href="#" class="sec-more-btn">Read More <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+    <div class="reveal" style="margin-bottom:24px">
+      <div class="sec-title st-teal"><i class="fas fa-newspaper"></i> சமீபத்திய செய்திகள்</div>
+      <div class="grid-2">
+        <div class="latest-list">
+          <div class="lat-item"><div class="lat-thumb"><img src="images/samb news 1.avif" alt="" onerror="this.src='https://placehold.co/80x80/8b0000/fff?text=செய்தி'"/></div><div class="lat-body"><a href="#" class="lat-title">மேகதாது அணை கட்டுவதை எதிர்க்கும் உரிமை தமிழ்நாட்டிற்கு இல்லையா?- டி.டி.வி.தினகரன் கண்டனம்...</a><span class="dt"><i class="fas fa-clock"></i>மே 20, 2025</span></div></div>
+          <div class="lat-item"><div class="lat-thumb"><img src="images/samb news 2.avif" alt="" onerror="this.src='https://placehold.co/80x80/0b7d8c/fff?text=செய்தி'"/></div><div class="lat-body"><a href="#" class="lat-title">தமிழகத்தில் இன்று தொடங்கி 5 நாட்கள் கனமழைக்கு வாய்ப்பு...</a><span class="dt"><i class="fas fa-clock"></i>மே 20, 2025</span></div></div>
+          <div class="lat-item"><div class="lat-thumb"><img src="images/samb news 3.avif" alt="" onerror="this.src='https://placehold.co/80x80/c8820a/fff?text=செய்தி'"/></div><div class="lat-body"><a href="#" class="lat-title">நீதிமன்றத் தீர்ப்பை மீறி மேகதாது அணையைக் கட்ட கர்நாடகம் முயற்சி!- வைகோ கண்டனம்...</a><span class="dt"><i class="fas fa-clock"></i>மே 19, 2025</span></div></div>
+        </div>
+        <div class="latest-list">
+          <div class="lat-item"><div class="lat-thumb"><img src="images/samb news 4.avif" alt="" onerror="this.src='https://placehold.co/80x80/131328/fff?text=செய்தி'"/></div><div class="lat-body"><a href="#" class="lat-title">EV கார் புதிய மாடல் – டாட்டா மோட்டார்ஸ் இந்தியாவில் அறிமுகம்</a><span class="dt"><i class="fas fa-clock"></i>மே 19, 2025</span></div></div>
+          <div class="lat-item"><div class="lat-thumb"><img src="images/news 3.avif" alt="" onerror="this.src='https://placehold.co/80x80/8b0000/fff?text=செய்தி'"/></div><div class="lat-body"><a href="#" class="lat-title"> முன்னாள் அமைச்சர் சேகர்பாபு மீது போலீசார் வழக்குப்பதிவு..</a><span class="dt"><i class="fas fa-clock"></i>மே 19, 2025</span></div></div>
+          <div class="lat-item"><div class="lat-thumb"><img src="images/news 2.avif" alt="" onerror="this.src='https://placehold.co/80x80/0b7d8c/fff?text=செய்தி'"/></div><div class="lat-body"><a href="#" class="lat-title">"யாரையும் புண்படுத்தும்படி பேச வேண்டாம்" - தி.மு.க.-வினருக்கு மு.க.ஸ்டாலின் வேண்டுகோள்!...</a><span class="dt"><i class="fas fa-clock"></i>மே 19, 2025</span></div></div>
+        </div>
+      </div>
+
+      <!-- Latest News – Read More -->
+      <div class="sec-more-divider">
+        <a href="#" class="sec-more-btn">Read More <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+    <!-- ╔═════════════════════════════════╗
+         TECH + AUTO
+    ╚═════════════════════════════════╝ -->
+    <div class="reveal">
+      <div class="dual-cols">
+        <!-- Tech -->
+        <div class="dc-inner">
+          <div class="sec-title st-navy"><i class="fas fa-microchip"></i> தொழில்நுட்பம்</div>
+          <div class="col-feat">
+            <img src="images/tech 1.avif" alt="" onerror="this.src='https://placehold.co/540x200/131328/fff?text=தொழில்நுட்பம்'"/>
+            <div class="col-feat-ov">
+              <p class="cfo-title">மாதக்கணக்காக வெறும் 4 மணி நேரம் தூக்கம்.. அதிகாலை 3 மணி வரை பணி - மெட்டாவில் பணிநீக்கம் செய்யப்பட்டவர் குறித்து சக ஊழியர...</p>
+              <div style="display:flex;align-items:center;justify-content:space-between">
+                <span class="hero-date"><i class="fas fa-clock"></i> மே 20</span>
+                <a href="#" class="btn btn-gold" style="font-size:.68rem;padding:5px 11px">மேலும் படிக்க</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-list">
+            <div class="col-item"><div class="ci-thumb"><img src="images/tech 1.avif" alt="" onerror="this.src='https://placehold.co/74x64/c8820a/fff?text=Tech'"/></div><div class="ci-body"><a href="#" class="ci-title">அறிந்து கொள்ளுங்கள் சாட் ஜிபிடியில் புதிய அப்டேட்..!</a><span class="dt"><i class="fas fa-clock"></i>மே 20</span></div></div>
+            <div class="col-item"><div class="ci-thumb"><img src="images/tech 2.avif" alt="" onerror="this.src='https://placehold.co/74x64/0b7d8c/fff?text=Tech'"/></div><div class="ci-body"><a href="#" class="ci-title">டிஜிட்டல் மயமாகும் நீதித்துறை.. ‘ஒரு வழக்கு ஒரு தரவு', Su Sahaya ஏஐ Chatbot...</a><span class="dt"><i class="fas fa-clock"></i>மே 19</span></div></div>
+            <div class="col-item"><div class="ci-thumb"><img src="images/tech 3.avif" alt="" onerror="this.src='https://placehold.co/74x64/8b0000/fff?text=Tech'"/></div><div class="ci-body"><a href="#" class="ci-title">நிலவில் நேரடியாகத் தரையிறங்கும் முயற்சியை மாற்றியது நாசா...</a><span class="dt"><i class="fas fa-clock"></i>மே 19</span></div></div>
+          </div>
+        </div>
+        <!-- Auto -->
+        <div class="dc-inner">
+          <div class="sec-title st-teal"><i class="fas fa-car"></i> ஆட்டோமொபைல்</div>
+          <div class="col-feat">
+            <img src="images/auto 1.avif" alt="" onerror="this.src='https://placehold.co/540x200/0b7d8c/fff?text=ஆட்டோமொபைல்'"/>
+            <div class="col-feat-ov">
+              <p class="cfo-title"> Maruti Suzuki | ஜூன் மாதத்தில் விலை உயர்வு... வாடிக்கையாளர்களுக்கு மாருதி சுசுகி அதிர்ச்சி தகவல்!...</p>
+              <div style="display:flex;align-items:center;justify-content:space-between">
+                <span class="hero-date"><i class="fas fa-clock"></i> மே 20</span>
+                <a href="#" class="btn btn-teal" style="font-size:.68rem;padding:5px 11px">மேலும் படிக்க</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-list">
+            <div class="col-item"><div class="ci-thumb"><img src="images/auto 2.avif" alt="" onerror="this.src='https://placehold.co/74x64/c8820a/fff?text=Auto'"/></div><div class="ci-body"><a href="#" class="ci-title">Mini | மினி கூப்பர் S GP Inspired Edition இந்தியாவில் அறிமுகம்...</a><span class="dt"><i class="fas fa-clock"></i>மே 20</span></div></div>
+            <div class="col-item"><div class="ci-thumb"><img src="images/auto 3.avif" alt="" onerror="this.src='https://placehold.co/74x64/131328/fff?text=Auto'"/></div><div class="ci-body"><a href="#" class="ci-title">நாடு முழுவதும் கடந்த நிதி ஆண்டில் 2.97 கோடி வாகனங்கள் பதிவு... </a><span class="dt"><i class="fas fa-clock"></i>மே 19</span></div></div>
+            <div class="col-item"><div class="ci-thumb"><img src="images/auto 4.avif" alt="" onerror="this.src='https://placehold.co/74x64/8b0000/fff?text=Auto'"/></div><div class="ci-body"><a href="#" class="ci-title">Royal Enfield | சூப்பர் அப்டேட்களுடன் அறிமுகமான 2026 கெரில்லா 450 - என்ன ஸ்பெஷல்?...</a><span class="dt"><i class="fas fa-clock"></i>மே 19</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tech + Auto – Read More (two buttons side by side) -->
+    <div class="sec-more-divider reveal">
+      <a href="#" class="sec-more-btn">Read More <i class="fas fa-chevron-right"></i></a>
+    </div>
+
+    <!-- Tech / Auto Scroll -->
+    <div class="reveal" style="margin-bottom:24px">
+      <div class="sec-accent"><span class="sa-bar sa-teal"></span><span>தொழில்நுட்பம் & வாகன தலைப்புகள்</span></div>
+      <div class="hscroll-wrap">
+        <button class="sc-prev" onclick="scrollRow('techRow',-1)"><i class="fas fa-chevron-left"></i></button>
+        <div class="hscroll-row" id="techRow">
+          <div class="card"><div class="c-img"><img src="images/techno extra 1.avif" alt="" onerror="this.src='https://placehold.co/220x165/131328/fff?text=தொழில்நுட்பம்'"/></div><div class="c-body"><a href="#" class="c-title">நிலவில் நேரடியாகத் தரையிறங்கும் முயற்சியை மாற்றியது நாசா...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 18</span><a href="#" class="btn btn-navy" style="font-size:.64rem;padding:4px 8px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/techno extra 2.avif" alt="" onerror="this.src='https://placehold.co/220x165/0b7d8c/fff?text=ஆட்டோமொபைல்'"/></div><div class="c-body"><a href="#" class="c-title">ஒன்பிளஸ் நோர்ட் சிஇ6 அறிமுகம்!...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 18</span><a href="#" class="btn btn-teal" style="font-size:.64rem;padding:4px 8px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/techno extra 3.avif" alt="" onerror="this.src='https://placehold.co/220x165/8b0000/fff?text=தொழில்நுட்பம்'"/></div><div class="c-body"><a href="#" class="c-title">AI-க்கு தடை.. ஆஸ்கார் அகாடமி எடுத்த அதிரடி முடிவு..</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 17</span><a href="#" class="btn btn-red" style="font-size:.64rem;padding:4px 8px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/techno extra 4.avif" alt="" onerror="this.src='https://placehold.co/220x165/c8820a/fff?text=ஆட்டோமொபைல்'"/></div><div class="c-body"><a href="#" class="c-title">OTP-யே தேவையில்ல.. ஏஐ Deepfake மூலம் ஆதார் பயோமெட்ரிக்கை ஏமாற்றி தொழிலதிபர் கணக்கில் நூதன மோசடி!...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 17</span><a href="#" class="btn btn-gold" style="font-size:.64rem;padding:4px 8px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/techno intro 5.avif" alt="" onerror="this.src='https://placehold.co/220x165/131328/fff?text=தொழில்நுட்பம்'"/></div><div class="c-body"><a href="#" class="c-title">எல்லாமே மாறுது.. புதிய Smartphone-ஐ உருவாக்கும் OpenAI - எதிர்காலமே...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 16</span><a href="#" class="btn btn-navy" style="font-size:.64rem;padding:4px 8px">மேலும் படிக்க</a></div></div></div>
+        </div>
+        <button class="sc-next" onclick="scrollRow('techRow',1)"><i class="fas fa-chevron-right"></i></button>
+      </div>
+
+      <!-- Tech/Auto Scroll – Read More -->
+      <div class="sec-more-divider reveal">
+        <a href="#" class="sec-more-btn">Read More <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+    <!-- ╔═════════════════════════════════╗
+         SPORTS + MEDICAL
+    ╚═════════════════════════════════╝ -->
+    <div class="reveal">
+      <div class="dual-cols">
+        <div class="dc-inner">
+          <div class="sec-title st-red"><i class="fas fa-trophy"></i> விளையாட்டு</div>
+          <div class="col-feat">
+            <img src="images/sports 1.avif" alt="" onerror="this.src='https://placehold.co/540x200/8b0000/fff?text=விளையாட்டு'"/>
+            <div class="col-feat-ov">
+              <p class="cfo-title">CSK vs MI – IPL 2025 இறுதி போட்டியில் தோனி அதிரடி</p>
+              <div style="display:flex;align-items:center;justify-content:space-between">
+                <span class="hero-date"><i class="fas fa-clock"></i> மே 20</span>
+                <a href="#" class="btn btn-red" style="font-size:.68rem;padding:5px 11px">மேலும் படிக்க</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-list">
+            <div class="col-item"><div class="ci-thumb"><img src="images/sports 2.avif" alt="" onerror="this.src='https://placehold.co/74x64/8b0000/fff?text=விளை'"/></div><div class="ci-body"><a href="#" class="ci-title">IPL 2026 | ஐதராபாத்- பெங்களூரு அணிகள் இன்று பலப்பரீட்சை...</a><span class="dt"><i class="fas fa-clock"></i>மே 20</span></div></div>
+            <div class="col-item"><div class="ci-thumb"><img src="images/sports 3.avif" alt="" onerror="this.src='https://placehold.co/74x64/c0151a/fff?text=விளை'"/></div><div class="ci-body"><a href="#" class="ci-title">Malaysia Masters: காலிறுதியில் அஷ்மிதா தோல்வி...</a><span class="dt"><i class="fas fa-clock"></i>மே 19</span></div></div>
+          </div>
+        </div>
+        <div class="dc-inner">
+          <div class="sec-title st-teal"><i class="fas fa-stethoscope"></i> மருத்துவம்</div>
+          <div class="col-feat">
+            <img src="images/medical 1.avif" alt="" onerror="this.src='https://placehold.co/540x200/0b7d8c/fff?text=மருத்துவம்'"/>
+            <div class="col-feat-ov">
+              <p class="cfo-title">Ranipettai News Free medical camp at Sollinger..</p>
+              <div style="display:flex;align-items:center;justify-content:space-between">
+                <span class="hero-date"><i class="fas fa-clock"></i> மே 20</span>
+                <a href="#" class="btn btn-teal" style="font-size:.68rem;padding:5px 11px">மேலும் படிக்க</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-list">
+            <div class="col-item"><div class="ci-thumb"><img src="images/medical 2.avif" alt="" onerror="this.src='https://placehold.co/74x64/0b7d8c/fff?text=மருத்'"/></div><div class="ci-body"><a href="#" class="ci-title">நாடு முழுவதும் மருந்து கடைகள் இன்று முழு அடைப்பு போராட்டம்...</a><span class="dt"><i class="fas fa-clock"></i>மே 20</span></div></div>
+            <div class="col-item"><div class="ci-thumb"><img src="images/medical 3.avif" alt="" onerror="this.src='https://placehold.co/74x64/12a0b4/fff?text=மருத்'"/></div><div class="ci-body"><a href="#" class="ci-title">2025-இல் ஒரே குடும்பத்தில் 5 பேர் தேர்ச்சி.. 2026 நீட் வினாத்தாள் கசிவு வழக்கில் அதே குடும்பத்தினர் கைது - பகீர் பின்னணி...</a><span class="dt"><i class="fas fa-clock"></i>மே 19</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sports + Medical – Read More (two buttons) -->
+    <div class="sec-more-divider reveal">
+      <a href="#" class="sec-more-btn">Read More <i class="fas fa-chevron-right"></i></a>
+    </div>
+
+    <!-- Sports Scroll Row -->
+    <div class="reveal" style="margin-bottom:24px">
+      <div class="sec-accent"><span class="sa-bar sa-red"></span><span>சமீபத்திய விளையாட்டு செய்திகள்</span></div>
+      <div class="hscroll-wrap">
+        <button class="sc-prev" onclick="scrollRow('sportRow',-1)"><i class="fas fa-chevron-left"></i></button>
+        <div class="hscroll-row" id="sportRow">
+          <div class="card"><div class="c-img"><img src="images/sports extra 1.avif" alt="" onerror="this.src='https://placehold.co/220x165/8b0000/fff?text=விளையாட்டு'"/></div><div class="c-body"><a href="#" class="c-title">IPL 2026 | ஐ.பி.எல். தொடரில் மோசமான சாதனை... ரஷித் கானை பின்னுக்குத் தள்ளிய அன்ஷுல் கம்போஜ்...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 19</span><a href="#" class="btn btn-red" style="font-size:.64rem;padding:4px 8px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/sports extra 2.avif" alt="" onerror="this.src='https://placehold.co/220x165/0b7d8c/fff?text=விளையாட்டு'"/></div><div class="c-body"><a href="#" class="c-title">MS Dhoni | ஐ.பி.எல். 2026-க்கு பின் எம்.எஸ். தோனி ஓய்வு? ருதுராஜ் கெய்க்வாட் சொன்ன பதில்...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 18</span><a href="#" class="btn btn-teal" style="font-size:.64rem;padding:4px 8px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/sports extra 3.avif" alt="" onerror="this.src='https://placehold.co/220x165/c8820a/fff?text=விளையாட்டு'"/></div><div class="c-body"><a href="#" class="c-title">Hamburg Open tennis: அரையிறுதிக்கு முன்னேறினார் டாமி பால்...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 17</span><a href="#" class="btn btn-gold" style="font-size:.64rem;padding:4px 8px">மேலும் படிக்க</a></div></div></div>
+          <div class="card"><div class="c-img"><img src="images/sports extra 4.avif" alt="" onerror="this.src='https://placehold.co/220x165/131328/fff?text=விளையாட்டு'"/></div><div class="c-body"><a href="#" class="c-title">ஐபிஎல் 2026: 230 ரன்கள் இலக்கு நிர்ணயித்த குஜராத் - ப்ளே ஆஃப் வாய்ப்பை தக்கவைக்குமா சென்னை?...</a><div class="c-foot"><span class="dt"><i class="fas fa-clock"></i>மே 16</span><a href="#" class="btn btn-navy" style="font-size:.64rem;padding:4px 8px">மேலும் படிக்க</a></div></div></div>
+        </div>
+        <button class="sc-next" onclick="scrollRow('sportRow',1)"><i class="fas fa-chevron-right"></i></button>
+      </div>
+
+      <!-- Sports Scroll – Read More -->
+      <div class="sec-more-divider">
+        <a href="#" class="sec-more-btn">Read More <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+    <!-- ╔═════════════════════════════════╗
+         WEB STORIES
+    ╚═════════════════════════════════╝ -->
+    <div class="ws-section reveal">
+      <div class="ws-title">வெப் ஸ்டோரீஸ்</div>
+      <div class="ws-grid">
+
+        <!-- Story 1 -->
+        <div class="ws-card">
+          <img src="images/web stories 1.avif" alt="Web Story 1"
+               onerror="this.src='https://placehold.co/320x460/8b0000/ffffff?text=வெப்+ஸ்டோர்'"/>
+          <div class="ws-card-overlay">
+            <p class="ws-headline">காரமணி இனிப்பு சுண்டல்</p>
+            <span class="ws-date"><i class="fas fa-calendar-alt"></i> 20 May 2026</span>
+          </div>
+        </div>
+
+        <!-- Story 2 -->
+        <div class="ws-card">
+          <img src="images/web stories 2.avif" alt="Web Story 2"
+               onerror="this.src='https://placehold.co/320x460/0b7d8c/ffffff?text=வெப்+ஸ்டோர்'"/>
+          <div class="ws-card-overlay">
+            <p class="ws-headline">உடலுக்கு மட்டுமல்ல, மூளைக்கும் ஓய்வு தேவை</p>
+            <span class="ws-date"><i class="fas fa-calendar-alt"></i> 18 May 2026</span>
+          </div>
+        </div>
+
+        <!-- Story 3 -->
+        <div class="ws-card">
+          <img src="images/web stories 3.avif" alt="Web Story 3"
+               onerror="this.src='https://placehold.co/320x460/c8820a/ffffff?text=வெப்+ஸ்டோர்'"/>
+          <div class="ws-card-overlay">
+            <p class="ws-headline">இரவில் சாப்பிடக்கூடாத உணவுகள்</p>
+            <span class="ws-date"><i class="fas fa-calendar-alt"></i> 17 May 2026</span>
+          </div>
+        </div>
+
+        <!-- Story 4 -->
+        <div class="ws-card">
+          <img src="images/web stories 4.avif" alt="Web Story 4"
+               onerror="this.src='https://placehold.co/320x460/131328/ffffff?text=வெப்+ஸ்டோர்'"/>
+          <div class="ws-card-overlay">
+            <p class="ws-headline">காலை வேளையில் பாதாம் சாப்பிட்டால்...</p>
+            <span class="ws-date"><i class="fas fa-calendar-alt"></i> 12 May 2026</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Web Stories Read More -->
+      <div class="sec-more-divider">
+        <a href="#" class="sec-more-btn">Read More <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+    <!-- ╔═════════════════════════════════╗
+         ASTROLOGY
+    ╚═════════════════════════════════╝ -->
+    <div style="background:var(--gold-pale);border-radius:var(--r-md);padding:18px" class="reveal">
+      <div class="sec-title st-gold" style="margin-bottom:16px"><i class="fas fa-star"></i> ராசி பலன் | Rasi Palan</div>
+      <div class="astro-grid">
+        <div class="astro-card"> <img src="images/rasi 1.avif" alt="mesham"> <div class="ast-ta">மேஷம்</div><div class="ast-en">Mesham</div><p class="ast-prev">இன்று நல்ல நாள். தொழிலில் முன்னேற்றம் கிட்டும்.</p><a href="#" class="btn btn-red" style="font-size:.62rem;padding:4px 10px"><i class="fas fa-star"></i>  பலன் </a></div>
+        <div class="astro-card"> <img src="images/rasi 2.avif" alt="rishabam"> <div class="ast-ta">ரிஷபம்</div><div class="ast-en">Rishabam</div><p class="ast-prev">குடும்பத்தில் மகிழ்ச்சி. பண வரவு உண்டு.</p><a href="#" class="btn btn-gold" style="font-size:.62rem;padding:4px 10px"><i class="fas fa-star"></i> பலன்</a></div>
+        <div class="astro-card"> <img src="images/rasi 3.avif" alt="mithunam"> <div class="ast-ta">மிதுனம்</div><div class="ast-en">Midhunam</div><p class="ast-prev">நண்பர்கள் உதவி. பயணம் வெற்றி.</p><a href="#" class="btn btn-teal" style="font-size:.62rem;padding:4px 10px"><i class="fas fa-star"></i> பலன்</a></div>
+        <div class="astro-card"> <img src="images/rasi 4.avif" alt="karkam"> <div class="ast-ta">கடகம்</div><div class="ast-en">Kadagam</div><p class="ast-prev">உடல்நலம் கவனிக்கவும். முதலீடு சாதகம்.</p><a href="#" class="btn btn-navy" style="font-size:.62rem;padding:4px 10px"><i class="fas fa-star"></i> பலன்</a></div>
+        <div class="astro-card"> <img src="images/rasi 5.avif" alt="simham"> <div class="ast-ta">சிம்மம்</div><div class="ast-en">Simmam</div><p class="ast-prev">வேலையில் அங்கீகாரம். பதவி உயர்வு.</p><a href="#" class="btn btn-red" style="font-size:.62rem;padding:4px 10px"><i class="fas fa-star"></i> பலன்</a></div>
+        <div class="astro-card"> <img src="images/rasi 6.avif" alt="kanni"> <div class="ast-ta">கன்னி</div><div class="ast-en">Kanni</div><p class="ast-prev">கல்வியில் சாதனை. பெற்றோர் ஆசி.</p><a href="#" class="btn btn-gold"><i class="fas fa-star"></i> பலன்</a></div>
+        <div class="astro-card"> <img src="images/rasi 7.avif" alt="mesham"> <div class="ast-ta">துலாம்</div><div class="ast-en">Mesham</div><p class="ast-prev">இன்று நல்ல நாள். தொழிலில் முன்னேற்றம் கிட்டும்.</p><a href="#" class="btn btn-red" style="font-size:.62rem;padding:4px 10px"><i class="fas fa-star"></i> பலன்</a></div>
+        <div class="astro-card"> <img src="images/rasi 8.avif" alt="rishabam"> <div class="ast-ta">விருச்சிகம்</div><div class="ast-en">Rishabam</div><p class="ast-prev">குடும்பத்தில் மகிழ்ச்சி. பண வரவு உண்டு.</p><a href="#" class="btn btn-gold" style="font-size:.62rem;padding:4px 10px"><i class="fas fa-star"></i> பலன்</a></div>
+        <div class="astro-card"> <img src="images/rasi 9.avif" alt="mithunam"> <div class="ast-ta">தனுசு</div><div class="ast-en">Midhunam</div><p class="ast-prev">நண்பர்கள் உதவி. பயணம் வெற்றி.</p><a href="#" class="btn btn-teal" style="font-size:.62rem;padding:4px 10px"><i class="fas fa-star"></i> பலன்</a></div>
+        <div class="astro-card"> <img src="images/rasi 10.avif" alt="karkam"> <div class="ast-ta"> மகரம்</div><div class="ast-en">Kadagam</div><p class="ast-prev">உடல்நலம் கவனிக்கவும். முதலீடு சாதகம்.</p><a href="#" class="btn btn-navy" style="font-size:.62rem;padding:4px 10px"><i class="fas fa-star"></i> பலன்</a></div>
+        <div class="astro-card"> <img src="images/rasi 11.avif" alt="simham"> <div class="ast-ta">கும்பம்</div><div class="ast-en">Simmam</div><p class="ast-prev">வேலையில் அங்கீகாரம். பதவி உயர்வு.</p><a href="#" class="btn btn-red" style="font-size:.62rem;padding:4px 10px"><i class="fas fa-star"></i> பலன்</a></div>
+        <div class="astro-card"> <img src="images/rasi 12.avif" alt="simham"> <div class="ast-ta">மீனம்</div><div class="ast-en">Simmam</div><p class="ast-prev">வேலையில் அங்கீகாரம். பதவி உயர்வு.</p><a href="#" class="btn btn-red" style="font-size:.62rem;padding:4px 10px"><i class="fas fa-star"></i> பலன்</a></div>
+     </div>
+
+      <!-- Astrology – Read More -->
+      <div class="sec-more-divider" style="padding-top:20px">
+        <a href="#" class="sec-more-btn">Read More <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+
+  </main>
+</div><!-- /page-body -->
+
+<!-- ═══════════════════════════════════════════════
+  FOOTER
+═══════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <!-- Brand -->
+      <div>
+        <div style="display:flex;align-items:center;gap:9px;margin-bottom:4px">
+          <div class="logo-box"><img src="images/maalaimalar logo.png" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/><span class="logo-fallback" style="display:none">மம</span></div>
+          <div><div class="f-lta">மாலை மலர்</div><div class="f-len">MAALAI MALAR</div></div>
+        </div>
+        <p class="f-desc">மாலை மலர் – தமிழகத்தின் நம்பகமான டிஜிட்டல் செய்தி இணையதளம். உண்மையான செய்திகள், விரைவான தகவல்கள், உங்களுக்காக.</p>
+        <div class="f-soc">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-telegram"></i></a>
+        </div>
+        <div class="f-apps">
+          <a href="#" class="f-app"><i class="fab fa-apple"></i> App Store</a>
+          <a href="#" class="f-app"><i class="fab fa-google-play"></i> Play Store</a>
+          <a href="#" class="f-app"><i class="fas fa-newspaper"></i> E-Paper</a>
+        </div>
+        <div class="f-stats">
+          <div class="fstat"><div class="fn">12L+</div><div class="fl">Facebook</div></div>
+          <div class="fstat"><div class="fn">8L+</div><div class="fl">YouTube</div></div>
+          <div class="fstat"><div class="fn">5L+</div><div class="fl">App Users</div></div>
+        </div>
+      </div>
+      <!-- Quick Links -->
+      <div>
+        <div class="f-h">விரைவு இணைப்புகள்</div>
+        <div class="f-links">
+          <a href="#">செய்திகள்</a><a href="#">தமிழ்நாடு</a><a href="#">இந்தியா</a><a href="#">உலகம்</a>
+          <a href="#">சினிமா</a><a href="#">விளையாட்டு</a><a href="#">ஜோதிடம்</a><a href="#">E-Paper</a>
+          <a href="#">பற்றி</a><a href="#">விளம்பரம்</a>
+        </div>
+      </div>
+      <!-- Categories -->
+      <div>
+        <div class="f-h">பிரிவுகள்</div>
+        <div class="f-links">
+          <a href="#">தொழில்நுட்பம்</a><a href="#">ஆட்டோமொபைல்</a><a href="#">மருத்துவம்</a>
+          <a href="#">கல்வி</a><a href="#">வேலைவாய்ப்பு</a><a href="#">நிதி</a>
+          <a href="#">பயணம்</a><a href="#">சமையல்</a><a href="#">ஆன்மீகம்</a>
+          <a href="#">லைஃப்ஸ்டைல்</a>
+        </div>
+      </div>
+      <!-- Contact -->
+      <div>
+        <div class="f-h">தொடர்பு கொள்ள</div>
+        <div class="f-contact">
+          <p><i class="fas fa-map-marker-alt"></i>123, அண்ணா சாலை, சென்னை – 600 002, தமிழ்நாடு</p>
+          <p><i class="fas fa-phone"></i>+91 44 2345 6789</p>
+          <p><i class="fas fa-envelope"></i>news@maalaimalar.com</p>
+          <p><i class="fas fa-globe"></i>www.maalaimalar.com</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 மாலை மலர் (Maalai Malar).</span> அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.
+      | <a href="#">தனியுரிமை கொள்கை</a> | <a href="#">பயன்பாட்டு விதிமுறைகள்</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════
+  BOTTOM NAV (mobile)
+═══════════════════════════════════════════════ -->
+<nav class="bottom-nav">
+  <div class="bnav-inner">
+    <button class="bnav-item bnav-home active" onclick="setActive(this)"><i class="fas fa-home"></i><span>முகப்பு</span></button>
+    <button class="bnav-item" onclick="setActive(this)"><i class="fas fa-search"></i><span>தேடு</span></button>
+    <button class="bnav-item" onclick="setActive(this)"><i class="fas fa-film"></i><span>சினிமா</span></button>
+    <button class="bnav-item" onclick="setActive(this)"><i class="fas fa-trophy"></i><span>விளை.</span></button>
+    <button class="bnav-item" onclick="openDrawer();setActive(this)"><i class="fas fa-bars"></i><span>மேலும்</span></button>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════
+  JAVASCRIPT
+═══════════════════════════════════════════════ -->
+<script>
+/* ── Scroll rows ── */
+function scrollRow(id, dir) {
+  const el = document.getElementById(id);
+  if (el) el.scrollBy({ left: dir * 480, behavior: 'smooth' });
+}
+
+/* ── Mobile search toggle ── */
+function toggleMobSearch() {
+  const bar = document.getElementById('mobSearchBar');
+  bar.classList.toggle('open');
+}
+
+/* ── Drawer ── */
+function openDrawer() {
+  document.getElementById('mobOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeDrawerDirect() {
+  document.getElementById('mobOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function closeDrawer(e) {
+  if (e.target === document.getElementById('mobOverlay')) closeDrawerDirect();
+}
+
+/* ── Category nav active ── */
+document.querySelectorAll('.cat-scroll li a').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    document.querySelectorAll('.cat-scroll li a').forEach(x => x.classList.remove('active'));
+    a.classList.add('active');
+  });
+});
+
+/* ── Bottom nav active ── */
+function setActive(btn) {
+  document.querySelectorAll('.bnav-item').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+
+/* ── Desktop search ── */
+function doSearch() {
+  const q = document.getElementById('searchInput').value.trim();
+  if (q) alert('தேடல்: ' + q);
+}
+document.getElementById('searchInput')?.addEventListener('keydown', e => {
+  if (e.key === 'Enter') doSearch();
+});
+
+/* ── IntersectionObserver reveal ── */
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    if (en.isIntersecting) { en.target.classList.add('visible'); observer.unobserve(en.target); }
+  });
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+/* ── Sticky header shadow ── */
+window.addEventListener('scroll', () => {
+  const h = document.getElementById('topHeader');
+  h.style.boxShadow = window.scrollY > 8 ? '0 6px 28px rgba(0,0,0,.32)' : '0 4px 24px rgba(0,0,0,.28)';
+});
+</script>
+</body>
+</html>
